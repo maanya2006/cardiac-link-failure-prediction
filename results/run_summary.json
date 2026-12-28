@@ -1,0 +1,46 @@
+{
+  "seed": 2026,
+  "n_sessions": 1000,
+  "n_boot": 1000,
+  "n_perm": 30,
+  "snr_for_1.1_transmissions": {
+    "simulation": 20.851260531481287,
+    "fu_2014": 9.368883075390158
+  },
+  "chosen_settings": {
+    "2%": {
+      "rule_measurement": "rssi",
+      "lr_C": 10,
+      "rf_min_leaf": 50,
+      "rule_train_pr_auc": {
+        "rssi": 0.9437641182724695,
+        "retx": 0.9010237769714458,
+        "delay": 0.8949724811513222,
+        "loss": 0.8741563761630166
+      }
+    },
+    "5%": {
+      "rule_measurement": "rssi",
+      "lr_C": 10,
+      "rf_min_leaf": 50,
+      "rule_train_pr_auc": {
+        "rssi": 0.9340468608619914,
+        "retx": 0.8794584914411937,
+        "delay": 0.8780806681467092,
+        "loss": 0.8563258906749145
+      }
+    },
+    "10%": {
+      "rule_measurement": "rssi",
+      "lr_C": 10,
+      "rf_min_leaf": 50,
+      "rule_train_pr_auc": {
+        "rssi": 0.9236740324438653,
+        "retx": 0.8526854049811198,
+        "delay": 0.8529448271892885,
+        "loss": 0.8324815166216335
+      }
+    }
+  },
+  "runtime_s": 175.0
+}
